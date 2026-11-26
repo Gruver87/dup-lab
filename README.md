@@ -1,3 +1,9 @@
+<p align="center">
+  <a href="https://github.com/Gruver87">
+    <img src="https://raw.githubusercontent.com/Gruver87/Gruver87/main/assets/card-dup-lab.png" alt="dup-lab — One-Command DUP Ecosystem Portal" width="880" />
+  </a>
+</p>
+
 # DUP Lab — start here
 
 [![ci](https://github.com/Gruver87/dup-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/Gruver87/dup-lab/actions/workflows/ci.yml)
