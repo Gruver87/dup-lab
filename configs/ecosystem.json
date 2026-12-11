@@ -71,6 +71,14 @@
       "pip": true,
       "clone_default": false,
       "note": "Optional — README → Shorts teaser (scripts/promo_teaser.py); not a soak claim"
+    },
+    {
+      "id": "dup-proofpack",
+      "github": "https://github.com/Gruver87/dup-proofpack.git",
+      "role": "content_seal",
+      "pip": true,
+      "clone_default": false,
+      "note": "Optional content seal (v0.8.6+). Not Presenter/Radar/L1 mix-in. included != finality != PASS."
     }
   ]
 }
