@@ -62,10 +62,12 @@ Verify anytime:
 Execution     agent skills pack · optional domain MCP
 Guardrails    policy-gate · skill-security-scan
 Trust         skills-eval · evidence-graph · skill-trust-plane
+Content seal  dup-proofpack (optional sibling — not wired into bootstrap)
 ```
 
 Domain combat stands (e.g. crypto market ops) are documented separately — see [`docs/CRYPTO_STAND.md`](docs/CRYPTO_STAND.md).  
-L1 protocol evidence stays a **separate** tree — skill `l1-boundary`.
+L1 protocol evidence stays a **separate** tree — skill `l1-boundary`.  
+Content seals: [`dup-proofpack`](https://github.com/Gruver87/dup-proofpack) (local/hybrid; not Presenter/Radar/L1 mix-in).
 
 ## Commands
 
